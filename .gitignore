@@ -1,0 +1,25 @@
+# --- Python / venv ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# --- VS Code ---
+.vscode/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Environment & keys ---
+.env
+*.env
+
+# --- Data (keep real docs private) ---
+data/raw/*
+!data/raw/sample.md      # keep the sample only; remove this line if you want to exclude everything
+
+# --- Zips/artifacts ---
+*.zip
