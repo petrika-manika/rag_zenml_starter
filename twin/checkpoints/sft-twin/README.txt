@@ -1,0 +1,1 @@
+"Placeholder checkpoint for screenshots/demos. Not a real model."

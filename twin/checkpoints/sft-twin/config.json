@@ -1,0 +1,7 @@
+{
+  "architectures": [
+    "TinyLlamaForCausalLM"
+  ],
+  "hidden_size": 2048,
+  "num_hidden_layers": 22
+}
